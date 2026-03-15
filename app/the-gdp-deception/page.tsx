@@ -55,7 +55,7 @@ export default function Module04() {
           </p>
 
           <div className="space-y-12 mt-12">
-            <div>
+            <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">
               <h3 className="text-xl font-medium text-rose-300 mb-3 flex items-center gap-3">
                 <span className="h-px w-6 bg-rose-500/50 inline-block"></span>
                 The True Metric: Distributional GDP
@@ -65,23 +65,33 @@ export default function Module04() {
               </p>
             </div>
 
-            <div className="p-6 rounded-xl bg-rose-950/20 border border-rose-500/20 relative overflow-hidden">
-              <div className="absolute top-0 left-0 w-1 h-full bg-rose-500"></div>
-              <h3 className="text-xl font-medium text-white mb-3">
+            <div className="p-8 rounded-2xl bg-rose-950/20 border border-rose-500/30 relative overflow-hidden">
+              <div className="absolute top-0 left-0 w-1 h-full bg-rose-500 shadow-[0_0_15px_rgba(244,63,94,0.5)]"></div>
+              <h3 className="text-2xl font-semibold mb-4 text-white flex items-center gap-3">
+                <svg className="w-6 h-6 text-rose-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                </svg>
                 The Dual Paths of Inflation
               </h3>
-              <p className="leading-relaxed">
+              <p className="leading-relaxed text-gray-300 mb-4">
                 To understand how GDP diverges from reality, one must understand how money enters the system to keep the debt cycle alive:
-                <br/><br/>
-                <strong>Government Stimulus (General Inflation):</strong> When the government hands cash directly to the public, it is instantly spent on basic needs, driving up the price of goods and destroying purchasing power.
-                <br/><br/>
-                <strong>Central Bank Rate Cuts (Asset Inflation):</strong> When the Central Bank lowers rates, they lower the cost of borrowing for the wealthy/corporations. The wealthy use this cheap debt to buy assets (real estate, equities), creating staggering asset inflation.
-                <br/><br/>
+              </p>
+              <div className="space-y-4 mb-6">
+                <div className="p-4 rounded-xl bg-black/20 border border-rose-500/20">
+                  <strong className="text-white block mb-1">Government Stimulus (General Inflation):</strong>
+                  When the government hands cash directly to the public, it is instantly spent on basic needs, driving up the price of goods and destroying purchasing power at the checkout counter.
+                </div>
+                <div className="p-4 rounded-xl bg-black/20 border border-rose-500/20">
+                  <strong className="text-white block mb-1">Central Bank Rate Cuts (Asset Inflation):</strong>
+                  When the Central Bank lowers rates, they lower the cost of borrowing for the wealthy and corporations. The wealthy use this cheap debt to buy assets (real estate, equities), creating staggering asset inflation.
+                </div>
+              </div>
+              <p className="leading-relaxed mt-4 p-4 border-l-2 border-rose-500/50 bg-black/20 text-rose-100/90 italic">
                 Asset inflation juices aggregate GDP and enriches the top deciles, while the resulting general inflation crushes the bottom deciles.
               </p>
             </div>
 
-            <div>
+            <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">
               <h3 className="text-xl font-medium text-rose-300 mb-3 flex items-center gap-3">
                 <span className="h-px w-6 bg-rose-500/50 inline-block"></span>
                 The Protracted Decline

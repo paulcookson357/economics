@@ -55,7 +55,7 @@ export default function Module03() {
           </p>
 
           <div className="space-y-12 mt-12">
-            <div>
+            <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">
               <h3 className="text-xl font-medium text-emerald-300 mb-3 flex items-center gap-3">
                 <span className="h-px w-6 bg-emerald-500/50 inline-block"></span>
                 The Sector Rotation of Debt
@@ -65,7 +65,7 @@ export default function Module03() {
               </p>
             </div>
 
-            <div>
+            <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">
               <h3 className="text-xl font-medium text-emerald-300 mb-3 flex items-center gap-3">
                 <span className="h-px w-6 bg-emerald-500/50 inline-block"></span>
                 Housing as the Apex Vessel
@@ -75,19 +75,25 @@ export default function Module03() {
               </p>
             </div>
 
-            <div className="p-6 rounded-xl bg-emerald-950/20 border border-emerald-500/20 relative overflow-hidden">
-              <div className="absolute top-0 left-0 w-1 h-full bg-emerald-500"></div>
-              <h3 className="text-xl font-medium text-white mb-3">
+            <div className="p-8 rounded-2xl bg-emerald-950/20 border border-emerald-500/30 relative overflow-hidden">
+              <div className="absolute top-0 left-0 w-1 h-full bg-emerald-500 shadow-[0_0_15px_rgba(16,185,129,0.5)]"></div>
+              <h3 className="text-2xl font-semibold mb-4 text-white flex items-center gap-3">
+                <svg className="w-6 h-6 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
                 The Paradox of Affordability and Wealth
               </h3>
-              <p className="leading-relaxed">
+              <p className="leading-relaxed text-gray-300">
                 When politicians enact policies framed as "helping homebuyers," the true structural objective is almost never to make the physical asset cheaper. Governments actively *avoid* lowering nominal house prices because depreciating assets destroy economic confidence. 
                 <br/><br/>
-                The actual goal is to manufacture new borrowers who can take on massive new mortgages, and to stimulate the <strong>Velocity of Money</strong>. By ensuring house prices constantly rise, the government creates "property wealth," encouraging homeowners to consume more or explicitly borrow against their home equity. Expanding GDP and genuinely affordable housing are mathematically mutually exclusive in a system that relies on housing as its primary debt engine.
+                The actual goal is to manufacture new borrowers who can take on massive new mortgages, and to stimulate the <strong>Velocity of Money</strong>. By ensuring house prices constantly rise, the government creates "property wealth," encouraging homeowners to consume more or explicitly borrow against their home equity.
+              </p>
+              <p className="leading-relaxed mt-4 p-4 border-l-2 border-emerald-500/50 bg-black/20 text-emerald-100/90 italic">
+                Expanding GDP and genuinely affordable housing are mathematically mutually exclusive in a system that relies on housing as its primary debt engine.
               </p>
             </div>
 
-            <div>
+            <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">
               <h3 className="text-xl font-medium text-emerald-300 mb-3 flex items-center gap-3">
                 <span className="h-px w-6 bg-emerald-500/50 inline-block"></span>
                 Supply Restrictions: Rational Resistance
@@ -97,7 +103,7 @@ export default function Module03() {
               </p>
             </div>
 
-            <div>
+            <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">
               <h3 className="text-xl font-medium text-emerald-300 mb-3 flex items-center gap-3">
                 <span className="h-px w-6 bg-emerald-500/50 inline-block"></span>
                 The Yield Limit: Erasing the Math

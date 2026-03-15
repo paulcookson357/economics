@@ -55,7 +55,7 @@ export default function Module02() {
           </p>
 
           <div className="space-y-12 mt-12">
-            <div>
+            <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">
               <h3 className="text-xl font-medium text-purple-300 mb-3 flex items-center gap-3">
                 <span className="h-px w-6 bg-purple-500/50 inline-block"></span>
                 The Political Misalignment
@@ -65,7 +65,7 @@ export default function Module02() {
               </p>
             </div>
 
-            <div>
+            <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">
               <h3 className="text-xl font-medium text-purple-300 mb-3 flex items-center gap-3">
                 <span className="h-px w-6 bg-purple-500/50 inline-block"></span>
                 The Confidence Catalyst
@@ -75,13 +75,19 @@ export default function Module02() {
               </p>
             </div>
 
-            <div className="p-6 rounded-xl bg-purple-950/20 border border-purple-500/20 relative overflow-hidden">
-              <div className="absolute top-0 left-0 w-1 h-full bg-purple-500"></div>
-              <h3 className="text-xl font-medium text-white mb-3">
+            <div className="p-8 rounded-2xl bg-purple-950/20 border border-purple-500/30 relative overflow-hidden">
+              <div className="absolute top-0 left-0 w-1 h-full bg-purple-500 shadow-[0_0_15px_rgba(168,85,247,0.5)]"></div>
+              <h3 className="text-2xl font-semibold mb-4 text-white flex items-center gap-3">
+                <svg className="w-6 h-6 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                </svg>
                 The Central Bank Survival Imperative
               </h3>
-              <p className="leading-relaxed">
-                While Politicians are driven by re-election, Central Banks are driven by survival. The Central Bank does not necessarily want to encourage endless new debt. However, because the economy is already structured intensely on leverage, allowing natural, high penalty rates to clear out "Zombie" entities threatens to collapse the entire healthy banking system with them. They are forced to cut rates not to blindly encourage new borrowing, but to prevent the crushing weight of *existing* systemic debt from taking down the entire system.
+              <p className="leading-relaxed text-gray-300">
+                While Politicians are driven by re-election, Central Banks are driven by survival. The Central Bank does not necessarily want to encourage endless new debt. However, because the economy is already structured intensely on leverage, allowing natural, high penalty rates to clear out "Zombie" entities threatens to collapse the entire healthy banking system with them.
+              </p>
+              <p className="leading-relaxed mt-4 p-4 border-l-2 border-purple-500/50 bg-black/20 text-purple-100/90 italic">
+                They are forced to cut rates not to blindly encourage new borrowing, but to prevent the crushing weight of existing systemic debt from taking down the entire system.
               </p>
             </div>
           </div>

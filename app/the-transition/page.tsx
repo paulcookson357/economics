@@ -58,8 +58,8 @@ export default function Module07() {
 
         <div className="lg:col-span-12 xl:col-span-7 prose prose-invert prose-lg max-w-none prose-p:text-gray-300 prose-headings:text-white prose-headings:font-outfit text-pretty order-1 xl:order-2">
           
-          <div className="space-y-12">
-            <div>
+          <div className="space-y-12 mt-12">
+            <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">
               <h2 className="text-2xl font-semibold mb-6 flex items-center gap-3">
                 The Vacuum of Political Courage
               </h2>
@@ -70,7 +70,7 @@ export default function Module07() {
               </p>
             </div>
 
-            <div>
+            <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">
               <h2 className="text-2xl font-semibold mb-6 flex items-center gap-3">
                 The Death of Credibility
               </h2>
@@ -81,7 +81,7 @@ export default function Module07() {
               </p>
             </div>
 
-            <div>
+            <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">
               <h2 className="text-2xl font-semibold mb-6 flex items-center gap-3">
                 Political Polarization & The Rise of Populism
               </h2>
@@ -92,12 +92,18 @@ export default function Module07() {
               </p>
             </div>
 
-            <div className="p-6 rounded-xl bg-red-950/20 border border-red-500/20 relative overflow-hidden mt-12">
-              <div className="absolute top-0 left-0 w-1 h-full bg-red-500"></div>
-              <h2 className="text-2xl font-semibold mb-3">Depression and Conflict</h2>
-              <p className="leading-relaxed">
+            <div className="p-8 rounded-2xl bg-red-950/20 border border-red-500/30 relative overflow-hidden">
+              <div className="absolute top-0 left-0 w-1 h-full bg-red-500 shadow-[0_0_15px_rgba(239,68,68,0.5)]"></div>
+              <h2 className="text-2xl font-semibold mb-4 text-white flex items-center gap-3">
+                <svg className="w-6 h-6 text-red-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                </svg>
+                Depression and Conflict
+              </h2>
+              <p className="leading-relaxed text-gray-300">
                 With political courage absent, Central Bank credibility exhausted, and the domestic political sphere highly polarized by populism, the structural gravity of the massive debt overhead can no longer be fought. This guarantees that the trajectory over the coming decade is an unavoidable slide into a widespread, severe Depression. 
-                <br/><br/>
+              </p>
+              <p className="leading-relaxed mt-4 p-4 border-l-2 border-red-500/50 bg-black/20 text-red-100/90 italic">
                 The darkest reality of macroeconomic history is that these scales of economic collapse do not resolve cleanly. When populations lose access to prosperity, when the wealth chasm becomes untenable, and when domestic governments run out of financial tricks to placate the populace, they invariably seek external scapegoats. Severe, systemic depressions historically end in one stark outcome: <strong>widespread geopolitical conflict.</strong> War becomes the ultimate cover for economic reset and sovereign default, serving as the violent but historically guaranteed end-state of the fiat debt cycle.
               </p>
             </div>

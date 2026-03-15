@@ -16,6 +16,11 @@ export default function Dispatches() {
       href: '/dispatches/output-vs-productivity', 
       title: 'Dispatch 02: Output vs. Productivity', 
       desc: 'Why "GDP Growth" does not mean your country is actually improving, and how the political class uses brute-force inputs to mask a dying economic engine.' 
+    },
+    {
+      href: '/dispatches/the-call-to-action', 
+      title: 'Dispatch 03: The Call to Action', 
+      desc: 'The immediate political mobilizing steps required to orchestrate a transition away from the fiat debt engine.' 
     }
   ];
 

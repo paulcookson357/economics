@@ -22,7 +22,8 @@ export default function Sidebar() {
     const dispatchLinks = [
       { href: '/dispatches', title: 'All Dispatches', color: 'zinc' },
       { href: '/dispatches/the-salt-pot', title: 'The Salt Pot', color: 'zinc' },
-      { href: '/dispatches/output-vs-productivity', title: 'Output vs. Productivity', color: 'zinc' }
+      { href: '/dispatches/output-vs-productivity', title: 'Output vs. Productivity', color: 'zinc' },
+      { href: '/dispatches/the-call-to-action', title: 'The Call to Action', color: 'orange' }
     ];
 
   return (

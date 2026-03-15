@@ -67,7 +67,7 @@ export default function Module05() {
           </p>
 
           <div className="space-y-12 mt-12">
-            <div>
+            <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">
               <h3 className="text-xl font-medium text-amber-300 mb-3 flex items-center gap-3">
                 <span className="h-px w-6 bg-amber-500/50 inline-block"></span>
                 The Accidental Aristocracy
@@ -77,7 +77,7 @@ export default function Module05() {
               </p>
             </div>
 
-            <div>
+            <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">
               <h3 className="text-xl font-medium text-amber-300 mb-3 flex items-center gap-3">
                 <span className="h-px w-6 bg-amber-500/50 inline-block"></span>
                 The Middle-Class Conflict of Interest
@@ -87,43 +87,45 @@ export default function Module05() {
               </p>
             </div>
 
-            <div className="p-6 rounded-xl bg-amber-950/20 border border-amber-500/20 relative overflow-hidden">
-              <div className="absolute top-0 left-0 w-1 h-full bg-amber-500"></div>
-              <h3 className="text-xl font-medium text-white mb-3">
-                The Unbridgeable Chasm (The Fate of the Children)
+            <div className="p-8 rounded-2xl bg-amber-950/20 border border-amber-500/30 relative overflow-hidden">
+              <div className="absolute top-0 left-0 w-1 h-full bg-amber-500 shadow-[0_0_15px_rgba(245,158,11,0.5)]"></div>
+              <h3 className="text-2xl font-semibold mb-4 text-white flex items-center gap-3">
+                <svg className="w-6 h-6 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                </svg>
+                The Unbridgeable Chasm
               </h3>
-              <p className="leading-relaxed">
+              <p className="leading-relaxed text-gray-300 mb-4">
                 The structural requirement to forever-inflate assets has created an unbridgeable chasm for the next generation. The mathematical reality is that wage growth fundamentally cannot keep pace with leveraged asset inflation. 
                 <br/><br/>
                 Therefore, the children of the "Accidental Aristocracy" face a binary outcome:
-                <br/>
-                <strong>The Inheritors:</strong> Those who will eventually inherit their parents' inflated property wealth, cementing an economy based on bloodline rather than merit.
-                <br/>
-                <strong>The Excluded:</strong> Those without property-owning parents, who are mathematically locked into a permanent renter class, transferring an ever-increasing percentage of their stagnant wages to the asset-owning class just to secure shelter.
               </p>
+              <div className="space-y-4">
+                <div className="p-4 rounded-xl bg-black/20 border border-amber-500/20">
+                  <strong className="text-white block mb-1">The Inheritors:</strong>
+                  Those who will eventually inherit their parents' inflated property wealth, cementing an economy based on bloodline rather than merit.
+                </div>
+                <div className="p-4 rounded-xl bg-black/20 border border-amber-500/20">
+                  <strong className="text-white block mb-1">The Excluded:</strong>
+                  Those without property-owning parents, who are mathematically locked into a permanent renter class, transferring an ever-increasing percentage of their stagnant wages to the asset-owning class just to secure shelter.
+                </div>
+              </div>
             </div>
 
-            <div>
+            <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">
               <h3 className="text-xl font-medium text-amber-300 mb-3 flex items-center gap-3">
                 <span className="h-px w-6 bg-amber-500/50 inline-block"></span>
-                The Democratic Stalemate
+                The Democratic Stalemate & The Blockchain Solution
               </h3>
-              <p className="leading-relaxed">
+              <p className="leading-relaxed mb-6">
                 Is it politically possible to solve this democratically? The stark reality is no. A government will never actively choose to enact policies that impoverish its largest, most reliable voting bloc (homeowners) to save the youth. As the adage goes, "Turkeys don't vote for Christmas." The current system of representative democracy inherently incentivizes politicians to protect the immediate wealth of the majority demographic to secure re-election, locking the system into a perpetual state of generational betrayal.
               </p>
-            </div>
-
-            <div>
-              <h3 className="text-xl font-medium text-amber-300 mb-3 flex items-center gap-3">
-                <span className="h-px w-6 bg-amber-500/50 inline-block"></span>
-                The Blockchain Solution
-              </h3>
               <p className="leading-relaxed">
                 To break this stalemate, the very mechanism of democracy must evolve. The proposed solution is a shift away from voting for <em>representatives</em> toward direct, decentralized voting on <em>policies</em> using blockchain technology. Similar to petition systems where a certain signature threshold forces parliamentary debate, a modern system would allow citizens to propose and vote directly on specific policies via a completely open, transparent, and immutable blockchain ledger, bypassing the self-preservation instincts of the traditional political class.
               </p>
             </div>
 
-            <div>
+            <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">
               <h3 className="text-xl font-medium text-amber-300 mb-3 flex items-center gap-3">
                 <span className="h-px w-6 bg-amber-500/50 inline-block"></span>
                 The Bank of Mom and Dad: Kicking the Can
@@ -135,25 +137,19 @@ export default function Module05() {
               </p>
             </div>
 
-            <div>
-              <h3 className="text-xl font-medium text-amber-300 mb-3 flex items-center gap-3">
-                <span className="h-px w-6 bg-amber-500/50 inline-block"></span>
-                The Ultimate Limit: Exhaustion and Default
-              </h3>
-              <p className="leading-relaxed">
-                This mechanism has a physical limit. As the cost to service the debt continually outpaces wage growth, the only way to keep the monthly payments "affordable" without crashing the asset price involves stretching the amortization term. We have moved from 25-year, to 30-year, and eventually toward 40 or 50-year multi-generational mortgages. 
-                <br/><br/>
-                The end-state of this trajectory is not a peaceful equilibrium. It is the mathematical exhaustion of the population's ability to absorb any further leverage, leading inevitably to mass defaults. Once the gap between the mortgage cost and local wages becomes unbridgeable, the existing vessel (housing) breaks. The political apparatus will then be forced to frantically search for new debt vessels—such as student loans or state-financed artificial intelligence—to keep the fiat system expanding.
-              </p>
-            </div>
-
-            <div className="p-6 rounded-xl bg-amber-950/20 border border-amber-500/20 relative overflow-hidden">
-              <div className="absolute top-0 left-0 w-1 h-full bg-amber-500"></div>
-              <h3 className="text-xl font-medium text-white mb-3">
+            <div className="p-8 rounded-2xl bg-amber-950/20 border border-amber-500/30 relative overflow-hidden">
+              <div className="absolute top-0 left-0 w-1 h-full bg-amber-500 shadow-[0_0_15px_rgba(245,158,11,0.5)]"></div>
+              <h3 className="text-2xl font-semibold mb-4 text-white flex items-center gap-3">
+                <svg className="w-6 h-6 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
                 The Demographic Demise
               </h3>
-              <p className="leading-relaxed">
-                The most profound collateral damage of this macro-financial structure is demographic collapse. There is a direct, mechanical link between the divergence of house prices from wages and plummeting birth rates. As the younger generation is mathematically priced out of independent shelter, they are forced to remain in their childhood homes. Without the physical space or compounding financial equity required to secure independence, family formation is critically delayed or permanently abandoned. This engineered wealth chasm does not just alter the economy; it physically writes the next generation out of existence.
+              <p className="leading-relaxed text-gray-300">
+                The most profound collateral damage of this macro-financial structure is demographic collapse. There is a direct, mechanical link between the divergence of house prices from wages and plummeting birth rates. As the younger generation is mathematically priced out of independent shelter, they are forced to remain in their childhood homes.
+              </p>
+              <p className="leading-relaxed mt-4 p-4 border-l-2 border-amber-500/50 bg-black/20 text-amber-100/90 italic">
+                Without the physical space or compounding financial equity required to secure independence, family formation is critically delayed or permanently abandoned. This engineered wealth chasm does not just alter the economy; it physically writes the next generation out of existence.
               </p>
             </div>
           </div>
