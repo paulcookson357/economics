@@ -2,14 +2,14 @@ import Link from 'next/link';
 
 export default function Home() {
   const modules = [
-    { href: '/module-01', title: 'The Productivity Mirage', number: '01', desc: 'How low interest rates functionally suppress genuine economic fitness.' },
-    { href: '/module-02', title: 'The Debt Cycle Necessity', number: '02', desc: 'Why the fiat economy is trapped into geometric debt expansion.' },
-    { href: '/module-03', title: 'The Housing Debt Vessel', number: '03', desc: 'How governments utilize housing to warehouse macroeconomic debt.' },
-    { href: '/module-04', title: 'The GDP Deception', number: '04', desc: 'Why aggregate GDP masks the decay of the working class.' },
-    { href: '/module-05', title: 'The Generational Betrayal', number: '05', desc: 'The unbridgeable wealth chasm between asset-owners and their children.' },
-    { href: '/module-06', title: 'The Defenses', number: '06', desc: 'Addressing Keynesian fears and the limits of technological deflation.' },
-    { href: '/module-07', title: 'The Transition', number: '07', desc: 'The inevitable end-state: depression, political polarization, and conflict.' },
-    { href: '/module-08', title: 'The Decentralized Escape', number: '08', desc: 'Bypassing the political class via direct blockchain referenda.' }
+    { href: '/the-productivity-mirage', title: 'The Productivity Mirage', number: '01', desc: 'How low interest rates functionally suppress genuine economic fitness.' },
+    { href: '/the-debt-cycle-necessity', title: 'The Debt Cycle Necessity', number: '02', desc: 'Why the fiat economy is trapped into geometric debt expansion.' },
+    { href: '/the-housing-debt-vessel', title: 'The Housing Debt Vessel', number: '03', desc: 'How governments utilize housing to warehouse macroeconomic debt.' },
+    { href: '/the-gdp-deception', title: 'The GDP Deception', number: '04', desc: 'Why aggregate GDP masks the decay of the working class.' },
+    { href: '/the-generational-betrayal', title: 'The Generational Betrayal', number: '05', desc: 'The unbridgeable wealth chasm between asset-owners and their children.' },
+    { href: '/the-defenses', title: 'The Defenses', number: '06', desc: 'Addressing Keynesian fears and the limits of technological deflation.' },
+    { href: '/the-transition', title: 'The Transition', number: '07', desc: 'The inevitable end-state: depression, political polarization, and conflict.' },
+    { href: '/the-decentralized-escape', title: 'The Decentralized Escape', number: '08', desc: 'Bypassing the political class via direct blockchain referenda.' }
   ];
 
   return (

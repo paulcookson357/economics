@@ -8,14 +8,14 @@ export default function Sidebar() {
 
     const links = [
       { href: '/', title: 'Home', number: '00', color: 'gray' },
-      { href: '/module-01', title: 'The Productivity Mirage', number: '01', color: 'indigo' },
-      { href: '/module-02', title: 'The Debt Cycle Necessity', number: '02', color: 'purple' },
-      { href: '/module-03', title: 'The Housing Debt Vessel', number: '03', color: 'emerald' },
-      { href: '/module-04', title: 'The GDP Deception', number: '04', color: 'rose' },
-      { href: '/module-05', title: 'The Generational Betrayal', number: '05', color: 'amber' },
-      { href: '/module-06', title: 'The Defenses', number: '06', color: 'blue' },
-      { href: '/module-07', title: 'The Transition', number: '07', color: 'red' },
-      { href: '/module-08', title: 'The Decentralized Escape', number: '08', color: 'teal' },
+      { href: '/the-productivity-mirage', title: 'The Productivity Mirage', number: '01', color: 'indigo' },
+      { href: '/the-debt-cycle-necessity', title: 'The Debt Cycle Necessity', number: '02', color: 'purple' },
+      { href: '/the-housing-debt-vessel', title: 'The Housing Debt Vessel', number: '03', color: 'emerald' },
+      { href: '/the-gdp-deception', title: 'The GDP Deception', number: '04', color: 'rose' },
+      { href: '/the-generational-betrayal', title: 'The Generational Betrayal', number: '05', color: 'amber' },
+      { href: '/the-defenses', title: 'The Defenses', number: '06', color: 'blue' },
+      { href: '/the-transition', title: 'The Transition', number: '07', color: 'red' },
+      { href: '/the-decentralized-escape', title: 'The Decentralized Escape', number: '08', color: 'teal' },
       { href: '/presentation', title: 'Slideshow Presentation', number: '09', color: 'cyan' },
     ];
 
