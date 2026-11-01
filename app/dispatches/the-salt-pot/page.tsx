@@ -34,7 +34,7 @@ export default function TheSaltPot() {
               Following the 2008 Global Financial Crisis, a common refrain among the general public was one of profound bewilderment: <em>"Where did all the money go?"</em> Trillions of dollars in housing and equity values evaporated almost overnight. In a physical world, if something vanishes, someone must have taken it.
             </p>
             <p className="leading-relaxed">
-              This question exposes the most fundamental misunderstanding the public holds about the modern fiat economy: <strong>The fatal conflation of "Currency" with "Valuation."</strong> Because the working class interacts with the economy through their checking accounts—where £1 is always exactly £1—they project this bounded, physical logic onto macroeconomic asset prices. They believe that a house "valued" at £500,000 contains £500,000 of hardened currency stored within its bricks.
+              This question exposes the most fundamental misunderstanding the public holds about the modern fiat economy: <strong>The fatal conflation of "Currency" with "Valuation."</strong> Because the working class interacts with the economy through their checking accounts—where £1 is always nominally £1—they project this bounded, physical logic onto macroeconomic asset prices. They believe that a house "valued" at £500,000 contains £500,000 of hardened currency stored within its bricks.
             </p>
           </div>
 
@@ -43,7 +43,7 @@ export default function TheSaltPot() {
               <svg className="w-6 h-6 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 002-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
               </svg>
-              Analogy 1: The Street of Houses
+              Analogy 1: The Street of Houses & Marginal Pricing
             </h2>
             <p className="leading-relaxed mb-6">
               Imagine a street with 10 identical houses. A decade ago, they all cost £100,000. For years, nobody moves. No money changes hands. The houses sit unchanged; they do not grow extra bedrooms, they do not sprout wings. 
@@ -57,6 +57,37 @@ export default function TheSaltPot() {
             <p className="leading-relaxed mt-6">
               On paper, £2,000,000 of new "value" has just been created across the street. But no actual money was added to the street. The "wealth" was entirely hallucinated based on the extreme debt leverage used to clear a single transaction at the margin. When the credit freezes—as it did in 2008—and the bank stops offering £300,000 loans, the value of the street instantaneously collapses back. No money was "lost," because the money was never there. It was just debt in a trench coat.
             </p>
+          </div>
+
+          {/* Visual Model: Marginal Pricing vs Actual Liquid Cash */}
+          <div className="not-prose my-10 p-6 md:p-8 rounded-2xl bg-zinc-950/80 border border-white/10 shadow-2xl backdrop-blur-xl">
+            <div className="flex items-center gap-2 mb-2 font-mono text-xs text-zinc-400">
+              <span className="w-2 h-2 rounded-full bg-amber-400" />
+              <span>THE MARGINAL VALUATION ILLUSION</span>
+            </div>
+            <h3 className="text-xl font-bold font-outfit text-white mb-4">Total Real Estate Paper Valuation vs Actual M1 Liquid Currency</h3>
+            
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+              <div className="p-4 rounded-xl bg-white/[0.02] border border-white/5">
+                <div className="text-xs text-zinc-400 font-mono mb-1">Total US Housing Market</div>
+                <div className="text-2xl font-bold font-outfit text-white">$52.0 Trillion</div>
+                <div className="text-xs text-amber-400/90 mt-1">Paper mark-to-market total</div>
+              </div>
+              <div className="p-4 rounded-xl bg-white/[0.02] border border-white/5">
+                <div className="text-xs text-zinc-400 font-mono mb-1">Annual Housing Turnover</div>
+                <div className="text-2xl font-bold font-outfit text-zinc-200">~3.8%</div>
+                <div className="text-xs text-zinc-400 mt-1">Only 4M homes traded/yr</div>
+              </div>
+              <div className="p-4 rounded-xl bg-white/[0.02] border border-white/5">
+                <div className="text-xs text-zinc-400 font-mono mb-1">Physical Currency in Circulation</div>
+                <div className="text-2xl font-bold font-outfit text-cyan-400">$2.3 Trillion</div>
+                <div className="text-xs text-zinc-400 mt-1">&lt;5% of housing paper "wealth"</div>
+              </div>
+            </div>
+
+            <div className="p-4 rounded-xl bg-amber-950/20 border border-amber-500/20 text-xs text-zinc-300 leading-relaxed font-mono">
+              <strong className="text-amber-300">Empirical Reality:</strong> Over 95% of national property wealth is a statistical derivative computed from the tiny 3.8% of marginal sales cleared each year using 30-year bank debt. If even 10% of owners simultaneously attempted to convert their homes into actual liquid cash, the market would instantly freeze.
+            </div>
           </div>
 
           <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">

@@ -16,6 +16,7 @@ export default function Sidebar() {
       { href: '/the-defenses', title: 'The Defenses', number: '06', color: 'blue' },
       { href: '/the-transition', title: 'The Transition', number: '07', color: 'red' },
       { href: '/the-decentralized-escape', title: 'The Decentralized Escape', number: '08', color: 'teal' },
+      { href: '/the-stolen-future', title: 'The Stolen Future (Story)', number: '★', color: 'rose' },
       { href: '/presentation', title: 'Slideshow Presentation', number: '09', color: 'cyan' },
     ];
 

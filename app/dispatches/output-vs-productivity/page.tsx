@@ -1,4 +1,10 @@
 import React from 'react';
+import MacroChart from '../../components/MacroChart';
+import { 
+  ukProductivityPuzzleData, 
+  ukProductivityPuzzleSeries, 
+  ukProductivityPuzzleStats 
+} from '../../data/macroDatasets';
 
 export const metadata = {
   title: 'Dispatch 02: Output vs. Productivity | The Living Model',
@@ -20,7 +26,7 @@ export default function OutputVsProductivity() {
           Output vs. Productivity
         </h1>
         <p className="text-xl text-gray-400 font-light leading-relaxed">
-          Why "GDP Growth" does not mean your country is actually improving, and how the political class uses inputs to mask a dying economic engine.
+          Why "GDP Growth" does not mean your country is actually improving, and how the political class uses brute-force inputs to mask a dying economic engine.
         </p>
       </header>
 
@@ -34,14 +40,14 @@ export default function OutputVsProductivity() {
               To understand how an economy works, we look at the classic factors of production—plus the fiat lubricant. The formula is simple: bring these elements together, and you generate <strong>Output</strong> (measured mathematically as GDP).
             </p>
             <ul className="list-disc pl-6 space-y-3 mb-6 text-gray-300">
-              <li><strong>Land/Resources:</strong> The physical space and materials needed to construct and transact.</li>
-              <li><strong>Labor:</strong> The human muscle and time applied to the work.</li>
-              <li><strong>Capital:</strong> The financing, debt, machinery, and tools required.</li>
-              <li><strong>Entrepreneurship:</strong> The human drive that organizes the first three to solve a problem.</li>
-              <li><strong>Currency:</strong> The oil in the engine. The medium of exchange that allows the transaction to settle seamlessly.</li>
+              <li><strong>Land & Physical Resources:</strong> The physical space, energy, and materials needed to construct and transact.</li>
+              <li><strong>Labor:</strong> The human muscle, cognitive capacity, and time applied to the work.</li>
+              <li><strong>Capital:</strong> The financing, machinery, computing infrastructure, and tools required.</li>
+              <li><strong>Entrepreneurship:</strong> The human drive that organizes the first three to solve a real problem.</li>
+              <li><strong>Currency:</strong> The oil in the engine—the medium of exchange that allows the transaction to settle seamlessly.</li>
             </ul>
             <p className="leading-relaxed">
-              If any of these factors are missing, output is depressed. If you want to artificially increase total output, you simply throw more of these inputs into the machine. 
+              If any of these factors are missing, output is depressed. If you want to artificially increase total headline output, you simply throw more brute inputs into the machine. 
             </p>
           </div>
 
@@ -51,31 +57,55 @@ export default function OutputVsProductivity() {
               The overarching deception of the modern political era is the deliberate conflation of <strong>Output</strong> (Gross Domestic Product) with true <strong>Productivity</strong>. 
             </p>
             <p className="leading-relaxed">
-              <em>Output</em> is merely the total volume of goods and services produced. If your nation imports 1,000,000 low-wage laborers, the overall Output of the nation will mathematically increase. If your central bank injects $1 Trillion in borrowed credit (Capital) into the system, Output will spike. 
+              <em>Output</em> is merely the total gross volume of goods and services produced. If your nation imports 1,500,000 workers or issues $1 Trillion in consumer credit, headline national output will mathematically rise.
             </p>
             <p className="leading-relaxed text-white font-medium mt-6">
-              But neither of those brute-force injections means the nation became more <em>Productive</em>. 
+              Neither of those brute-force injections means the nation became more <em>Productive</em>. 
             </p>
             <p className="leading-relaxed mt-6">
-              True Productivity is executing the <em>same</em> output for a <em>lower</em> input. It is the realm of technology, efficiency, and innovation. The United States maintains a vastly higher productivity rate than developing nations not because they work more hours, but because their capital is heavily concentrated into technological leverage—allowing one worker to produce the output of ten.
+              True Productivity is executing the <em>same</em> output for a <em>lower</em> input. It is the realm of efficiency, technological leverage, and structural optimization.
             </p>
           </div>
 
-          <div className="pt-8 border-t border-white/10">
-            <h2 className="text-2xl font-semibold mb-6 text-white">The Zombie Economy</h2>
+          {/* Empirical Macro Chart */}
+          <div className="not-prose my-10">
+            <MacroChart
+              title="The Productivity Illusion: UK Headline GDP vs Hours Worked vs Output Per Hour (2007–2024)"
+              subtitle="Official Office for National Statistics (ONS) data illustrates the 'productivity puzzle'. While headline GDP rose +22%, real output per hour worked inched up just 4% across 17 years. 82% of all headline output growth was achieved simply by working more hours and adding more bodies."
+              type="line"
+              data={ukProductivityPuzzleData}
+              series={ukProductivityPuzzleSeries}
+              source="UK Office for National Statistics (ONS) Productivity & Labour Market Statistics"
+              sourceUrl="https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/labourproductivity"
+              statCallouts={ukProductivityPuzzleStats}
+              themeColor="zinc"
+            />
+          </div>
+
+          <div>
+            <h2 className="text-2xl font-semibold mb-6">The Analogy of the Bakery</h2>
             <p className="leading-relaxed mb-6">
-              When true productivity stalls, an economy begins to die. But politicians cannot stand before the electorate and admit the engine is failing. They must show "Growth."
+              Consider a bakery staffed by one master baker producing 100 loaves of bread each morning.
             </p>
+            <p className="leading-relaxed mb-6">
+              If the owner wants to double output to 200 loaves, there are two distinct paths:
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6 not-prose">
+              <div className="p-6 rounded-xl bg-zinc-900/60 border border-zinc-700/50">
+                <h3 className="text-base font-semibold text-rose-300 mb-2">Path A: The Brute Force Input (Output)</h3>
+                <p className="text-sm text-gray-300">
+                  Hire a second baker and build a second wood-fired oven. The bakery now outputs 200 loaves, but unit costs are identical. The bakery is no more efficient; it is simply larger.
+                </p>
+              </div>
+              <div className="p-6 rounded-xl bg-zinc-900/60 border border-zinc-700/50">
+                <h3 className="text-base font-semibold text-emerald-300 mb-2">Path B: The Innovation (Productivity)</h3>
+                <p className="text-sm text-gray-300">
+                  The original baker designs an automated conveyor oven that allows one human to bake 200 loaves in half the time. The cost per loaf collapses, freeing surplus capital to lower prices or raise wages.
+                </p>
+              </div>
+            </div>
             <p className="leading-relaxed">
-              So, how do they generate "Growth" without productivity? By violently increasing the inputs. 
-            </p>
-            <p className="leading-relaxed mt-4 p-4 border-l-4 border-zinc-500 bg-zinc-950/50">
-              Imagine an economy slowly suffocating. To create the illusion of health, the central bank drastically reduces lending standards (increasing Capital and Currency inputs). Suddenly, struggling businesses that were previously making losses are handed cheap debt. 
-              <br/><br/>
-              These "Zombie Companies" can now hire more workers and continue operating. At the end of the year, the political class points to the rising GDP and declares victory. But nothing has become more productive. In fact, true productivity has been actively suppressed, because highly inefficient, dying businesses were kept alive by artificial credit, trapping labor and resources that should have been cleared out and reallocated to healthy, innovative sectors.
-            </p>
-            <p className="leading-relaxed mt-6">
-              You can always force the GDP number up by throwing more debt and labor into the furnace. But when you mistake the size of the fire for the efficiency of the engine, you guarantee the eventual collapse of both.
+              Western governments have completely abandoned Path B in favor of Path A. Because structural productivity requires allowing bad businesses to fail and taking long-term capital risks, politicians choose the quick fix: injecting debt and immigration to inflate headline output numbers, while individual prosperity rots from within.
             </p>
           </div>
 

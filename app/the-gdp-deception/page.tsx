@@ -1,4 +1,10 @@
 import NotebookAudioPlayer from '../components/NotebookAudioPlayer';
+import MacroChart from '../components/MacroChart';
+import { 
+  cantillonWedgeData, 
+  cantillonWedgeSeries, 
+  cantillonWedgeStats 
+} from '../data/macroDatasets';
 
 export const metadata = {
   title: 'Module 04: The GDP Deception | The Living Model',
@@ -7,20 +13,47 @@ export const metadata = {
 
 export default function Module04() {
   return (
-    <div className="animate-in fade-in slide-in-from-bottom-4 duration-500 max-w-5xl mx-auto px-8 py-20">
-      <header className="mb-16 border-b border-white/10 pb-12">
+    <div className="animate-in fade-in slide-in-from-bottom-4 duration-500 max-w-5xl mx-auto px-6 sm:px-8 py-16 md:py-20">
+      <header className="mb-12 border-b border-white/10 pb-10">
         <div className="inline-block px-3 py-1 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-400 text-sm font-medium tracking-wide mb-6">
           Module 04
         </div>
         <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-white via-gray-200 to-gray-500 mb-6 font-outfit">
           The GDP Deception.
         </h1>
-        <p className="text-xl text-gray-400 font-light leading-relaxed max-w-2xl">
-          Why aggregate GDP is a mathematically deceptive scoreboard used by politicians to mask the structural decay of the working class.
+        <p className="text-xl text-gray-400 font-light leading-relaxed max-w-3xl">
+          Why aggregate Gross Domestic Product is a mathematically deceptive scoreboard designed to conceal the Cantillon effect and the steady erosion of median purchasing power.
         </p>
       </header>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 relative">
+      {/* Core Premise & Full-Width Empirical Macro Chart */}
+      <section className="mb-16">
+        <h2 className="text-2xl font-semibold mb-4 text-white font-outfit">Core Premise</h2>
+        <p className="text-lg text-gray-300 leading-relaxed mb-6">
+          The primary scoreboard used by modern political administrations to declare economic health is Gross Domestic Product (GDP). However, aggregate GDP growth is a fundamentally deceptive metric. It calculates the gross velocity of fiat transactions, but deliberately obscures <em>who</em> captures that output. If a nation's top decile enriches itself by $5 Trillion through asset revaluations while the bottom 60% loses 10% of their real discretionary purchasing power, the official headline reads: <em>"Economy Expands 2.8%."</em>
+        </p>
+
+        {/* Empirical Macro Chart - Full Width */}
+        <MacroChart
+          title="The Cantillon Wedge: Asset Inflation vs Official CPI vs Real Wages (2000–2024)"
+          subtitle="Tracking cumulative gains indexed to 2000 baseline (100). Financial liquidity flowed directly into equities (+465%) and housing (+232%), while real median weekly wages grew only 14% across nearly a quarter century."
+          type="line"
+          data={cantillonWedgeData}
+          series={cantillonWedgeSeries}
+          source="Federal Reserve FRED, S&P Dow Jones & Bureau of Labor Statistics (BLS)"
+          sourceUrl="https://fred.stlouisfed.org/"
+          statCallouts={cantillonWedgeStats}
+          annotationLine={{
+            label: '2021',
+            text: '2021: Post-Pandemic M2 Wave',
+            color: '#f43f5e'
+          }}
+          themeColor="rose"
+        />
+      </section>
+
+      {/* Deep Dive & Audio Player Split */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 relative pt-12 border-t border-white/10">
         <div className="lg:col-span-12 xl:col-span-5 relative order-2 xl:order-1">
           <div className="sticky top-10">
             <NotebookAudioPlayer 
@@ -33,15 +66,15 @@ export default function Module04() {
               <ul className="space-y-4 text-sm text-gray-400">
                 <li className="flex gap-3">
                   <span className="text-rose-400 mt-0.5">01.</span>
-                  <span>Aggregate GDP is a meaningless metric to the individual compared to relative distribution by decile.</span>
+                  <span><strong>The Cantillon Wedge:</strong> Since 2000, equity assets gained +465% and housing gained +232%, while real median wages inched up only +14%.</span>
                 </li>
                 <li className="flex gap-3">
                   <span className="text-rose-400 mt-0.5">02.</span>
-                  <span>Two Inflations: Government stimulus drives consumer inflation; Central Bank cuts drive asset inflation.</span>
+                  <span><strong>The Fallacy of Aggregation:</strong> Aggregate GDP measures transaction volume, completely obscuring whether the gain was captured by the top 1% or the working majority.</span>
                 </li>
                 <li className="flex gap-3">
                   <span className="text-rose-400 mt-0.5">03.</span>
-                  <span>The poor will suffer protracted decline rather than rebel; the system only resets upon full macroeconomic volatility (hyperinflation/depression).</span>
+                  <span><strong>Two Paths of Inflation:</strong> Central bank credit directly fuels asset inflation (benefiting capital), while state deficits fuel general CPI (crushing labor).</span>
                 </li>
               </ul>
             </div>
@@ -49,19 +82,17 @@ export default function Module04() {
         </div>
 
         <div className="lg:col-span-12 xl:col-span-7 prose prose-invert prose-lg max-w-none prose-p:text-gray-300 prose-headings:text-white prose-headings:font-outfit text-pretty order-1 xl:order-2">
-          <h2 className="text-2xl font-semibold mb-6">Core Premise</h2>
-          <p className="mb-8 leading-relaxed">
-            The primary metric used by politicians globally to claim economic success is the expansion of Gross Domestic Product (GDP). However, aggregate GDP growth is a fundamentally deceptive metric. It measures the total volume of economic activity but entirely obscures the *distribution* of that activity. A government can proudly declare that "the economy is growing" even if the majority of the population is becoming significantly poorer in real terms, provided the top deciles accumulate enough wealth to offset the difference.
-          </p>
-
-          <div className="space-y-12 mt-12">
+          <div className="space-y-12">
             <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">
               <h3 className="text-xl font-medium text-rose-300 mb-3 flex items-center gap-3">
                 <span className="h-px w-6 bg-rose-500/50 inline-block"></span>
-                The True Metric: Distributional GDP
+                The Cantillon Effect Dissected
               </h3>
               <p className="leading-relaxed">
-                To the individual citizen, aggregate national GDP is a meaningless statistic. If a nation’s GDP increases, but that entire increase is captured by the top 1%, the aggregate number is a lie to the other 99%. An honest economic scoreboard would not report a single aggregate number. It would report <strong>GDP per capita, segmented by income decile</strong>. Politicians refuse to use this metric because it would instantly expose the structural decay of the working class.
+                In 1755, French-Irish economist Richard Cantillon articulated a profound truth: new money never enters an economy uniformly. It is injected at specific institutional nexus points—primary dealer investment banks, hedge funds, sovereign debt auctions, and defense conglomerates.
+              </p>
+              <p className="leading-relaxed mt-4">
+                The early recipients of that new credit spend it at current, uninflated prices, acquiring real physical assets, prime commercial land, and blue-chip equities. As that liquidity ripples through secondary and tertiary channels into the real economy, it bids up everyday living costs. By the time new currency reaches the blue-collar worker in the form of a 3% wage increase, grocery, energy, insurance, and housing costs have risen 25%.
               </p>
             </div>
 
@@ -74,30 +105,33 @@ export default function Module04() {
                 The Dual Paths of Inflation
               </h3>
               <p className="leading-relaxed text-gray-300 mb-4">
-                To understand how GDP diverges from reality, one must understand how money enters the system to keep the debt cycle alive:
+                Inflation is not a singular phenomenon; in a debt-engineered economy, it splits into two distinct operational vectors depending on the mechanism of money creation:
               </p>
               <div className="space-y-4 mb-6">
-                <div className="p-4 rounded-xl bg-black/20 border border-rose-500/20">
-                  <strong className="text-white block mb-1">Government Stimulus (General Inflation):</strong>
-                  When the government hands cash directly to the public, it is instantly spent on basic needs, driving up the price of goods and destroying purchasing power at the checkout counter.
+                <div className="p-4 rounded-xl bg-black/30 border border-rose-500/20">
+                  <strong className="text-white block mb-1">1. Central Bank Liquidity (Asset Inflation):</strong>
+                  When central banks execute Quantitative Easing and suppress benchmark rates, money enters through financial collateral. This liquidity stays trapped inside the asset stratosphere—bidding up stocks, private equity, high-end real estate, and art. The upper 10% feels extraordinarily wealthy, creating aggregate paper GDP growth.
                 </div>
-                <div className="p-4 rounded-xl bg-black/20 border border-rose-500/20">
-                  <strong className="text-white block mb-1">Central Bank Rate Cuts (Asset Inflation):</strong>
-                  When the Central Bank lowers rates, they lower the cost of borrowing for the wealthy and corporations. The wealthy use this cheap debt to buy assets (real estate, equities), creating staggering asset inflation.
+                <div className="p-4 rounded-xl bg-black/30 border border-rose-500/20">
+                  <strong className="text-white block mb-1">2. Government Fiscal Deficits (Consumer Inflation):</strong>
+                  When central governments distribute direct stimulus checks, subsidies, and unfunded entitlement expansions, that cash circulates instantly into non-discretionary necessities (food, gasoline, utilities). This triggers consumer price inflation (CPI), punishing low-income earners who hold zero financial assets.
                 </div>
               </div>
               <p className="leading-relaxed mt-4 p-4 border-l-2 border-rose-500/50 bg-black/20 text-rose-100/90 italic">
-                Asset inflation juices aggregate GDP and enriches the top deciles, while the resulting general inflation crushes the bottom deciles.
+                Asset inflation enriches capital holders and boosts headline GDP; consumer inflation destroys wage laborers. Both are direct consequences of the fiat debt engine.
               </p>
             </div>
 
             <div className="p-8 rounded-2xl bg-zinc-900/40 border border-zinc-700/50">
               <h3 className="text-xl font-medium text-rose-300 mb-3 flex items-center gap-3">
                 <span className="h-px w-6 bg-rose-500/50 inline-block"></span>
-                The Protracted Decline
+                The Suppressed Metric: Decile-Segmented GDP
               </h3>
               <p className="leading-relaxed">
-                A common assumption is that the working class will rapidly revolt against this mathematical divergence. The darker reality is that the lowest deciles lack the education and political power to change the structure. They will simply continue to suffer a declining standard of living. The divergence can stretch for a very long time; the system only resets when the entire macro-structure reaches its final binary breaking point (hyperinflation or depression).
+                If governments were forced to publish an honest economic scoreboard, they would decommission aggregate GDP immediately. The true barometer of societal prosperity is <strong>Real Net Worth and Median Consumption per Capita, Segmented by Income Decile</strong>.
+              </p>
+              <p className="leading-relaxed mt-4">
+                Under decile-segmented reporting, the data reveals an unmistakable structural reality: the top 10% have experienced unprecedented real capital compounding, while the bottom 50% have suffered forty years of purchasing power attrition. Aggregate GDP serves as a statistical smokescreen to prevent public recognition of that reality.
               </p>
             </div>
           </div>

@@ -1,21 +1,14 @@
 # Module 04: The GDP Deception
 
 **Core Premise:**
-The primary metric used by politicians globally to claim economic success is the expansion of Gross Domestic Product (GDP). However, aggregate GDP growth is a fundamentally deceptive metric. It measures the total volume of economic activity but entirely obscures the distribution of that activity. A government can proudly declare that "the economy is growing" even if the majority of the population is becoming significantly poorer in real terms, provided the top deciles accumulate enough wealth to offset the difference.
+Gross Domestic Product (GDP) is a fundamentally deceptive scoreboard used by governments to claim economic prosperity while masking the structural extraction of working-class purchasing power. Aggregate GDP tallies the gross volume of fiat transactions, but deliberately obscures the distribution of that output. When the top decile gains $5 Trillion through asset revaluations while median workers lose real purchasing power, official headlines celebrate positive GDP growth.
+
+**Key Empirical Evidence (Federal Reserve FRED, S&P Dow Jones, BLS):**
+- **The Cantillon Wedge (2000–2024):** Between 2000 and 2024, financial liquidity drove the S&P 500 up +465% and national home prices up +232%, while the official CPI basket rose +94% and real median weekly earnings rose a dismal +14% (averaging 0.55% annual stagnation).
+- **Wealth Concentration:** The top 1% wealth share climbed from 23% in 1989 to over 32% in 2024, holding more wealth than the bottom 90% combined.
 
 **Key Takeaways:**
-1. Aggregate GDP is a meaningless metric to the individual compared to relative distribution by decile.
-2. Two Inflations: Government stimulus drives consumer inflation; Central Bank cuts drive asset inflation.
-3. The poor will suffer protracted decline rather than rebel; the system only resets upon full macroeconomic volatility (hyperinflation/depression).
-
-## The True Metric: Distributional GDP
-To the individual citizen, aggregate national GDP is a meaningless statistic. If a nation's GDP increases, but that entire increase is captured by the top 1%, the aggregate number is a lie to the other 99%. An honest economic scoreboard would not report a single aggregate number. It would report GDP per capita, segmented by income decile. Politicians refuse to use this metric because it would instantly expose the structural decay of the working class.
-
-## The Dual Paths of Inflation
-To understand how GDP diverges from reality, one must understand how money enters the system to keep the debt cycle alive:
-Government Stimulus (General Inflation): When the government hands cash directly to the public, it is instantly spent on basic needs, driving up the price of goods and destroying purchasing power.
-Central Bank Rate Cuts (Asset Inflation): When the Central Bank lowers rates, they lower the cost of borrowing for the wealthy/corporations. The wealthy use this cheap debt to buy assets (real estate, equities), creating staggering asset inflation.
-Asset inflation juices aggregate GDP and enriches the top deciles, while the resulting general inflation crushes the bottom deciles.
-
-## The Protracted Decline
-A common assumption is that the working class will rapidly revolt against this mathematical divergence. The darker reality is that the lowest deciles lack the education and political power to change the structure. They will simply continue to suffer a declining standard of living. The divergence can stretch for a very long time; the system only resets when the entire macro-structure reaches its final binary breaking point (hyperinflation or depression).
+1. Aggregate GDP is meaningless to the individual compared to real net worth segmented by income decile.
+2. The Cantillon Effect: New money injected into financial markets enriches capital holders at uninflated prices, while later filtering down to wage workers as general inflation.
+3. Two Paths of Inflation: Central bank rate suppression fuels asset inflation (benefiting capital); government fiscal deficits fuel consumer price inflation (crushing labor).
+4. Governments refuse to publish decile-segmented GDP because it would immediately expose forty years of median economic attrition.

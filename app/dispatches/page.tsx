@@ -8,6 +8,11 @@ export const metadata = {
 export default function Dispatches() {
   const dispatches = [
     { 
+      href: '/the-stolen-future', 
+      title: 'Featured Story: The Stolen Future', 
+      desc: 'A 2.5-minute animated video and audio narrative following Maya (31) uncovering the anatomy of generational complicity.' 
+    },
+    { 
       href: '/dispatches/the-salt-pot', 
       title: 'Dispatch 01: The Salt Pot', 
       desc: 'Debunking the "Lost Money" myth of the 2008 GFC. Why rising house prices are merely a function of more currency chasing static assets.' 
